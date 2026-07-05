@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Var Example
+        var fname="Sonali";//Global Scope
+        var fname="Shreya";//re-declared allowed
+        fname="Diya";//re-assigned allowed
+        document.write(fname + "<br>");
+
+        // Let Example
+        let lname="Rajput";//block scopr or function scope
+        //let lname="rajput";//re-declared not allowed
+        lname="rajput";//re-assigned allowed
+        document.write(lname + "<br>");
+
+
+        // Const Example
+        const cname="Fortune Cloud";//block scopr or function scope
+        // const canme="TCS";//re-declared not allowed
+        //cname="TCS";//re-assigned not allowed
+        document.write(cname);
+
+    </script>
+</body>
+</html>
